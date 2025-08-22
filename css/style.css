@@ -1,0 +1,48 @@
+.a2{
+    display: flex;
+
+   
+    
+}
+.astro{
+    color: darkblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 55px;
+}
+.a1{
+   width: 50%;
+   font-size: 30px;
+}
+.a3{
+    width: 150%;
+    height: 60px;
+    font-size: 25px;
+}
+.a4{
+    color: white;
+    background-color: blue;
+    width: 150%;
+    height: 60px;
+    font-size: 25px;
+}
+.a5{
+    color: blue;
+    width: 150%;
+    height: 60px;
+    font-size: 25px;
+
+}
+.a6{
+    width: 120%;
+    height: 60px;
+    font-size: 25px;
+    color: white;
+    background-color: darkgreen;
+    padding-left: 30%;
+    padding-top: 10px;
+
+}
+.a1{
+    background-image: url(../imagem/foto1.jpg);
+    background-size: cover;
+}

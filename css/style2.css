@@ -1,0 +1,40 @@
+.lua{
+    margin-top: 2%;
+    font-size: 20px;
+    margin-left: 30%;
+}
+.sim{
+    margin-left: 30%;
+}
+.uti{
+    margin-left: 10%;
+}
+.lu{
+    color: darkblue;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.sulu{
+    color: white;
+    background-color: blue;
+}
+.zilu{
+    color: blue;
+
+}
+.z1{
+    font-size: 20px;
+    color: darkslategrey;
+}
+.l1{
+    color: black;
+    background-color: dimgray;
+}
+.l2{
+    color: white;
+    background-color: blue;
+}
+.a1{
+    background-image: url(../imagem/foto1.jpg);
+    background-size: cover;
+}
